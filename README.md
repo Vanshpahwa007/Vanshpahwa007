@@ -1,170 +1,37 @@
-<div align="center">
-
-<!-- BANNER -->
-![banner](https://github.com/Vanshpahwa007/Vanshpahwa007/blob/main/7028260d-bae4-440e-a4e5-452767008b9f.png)
-
-</div>
-
-<div align="center">
-
-```
-██╗   ██╗ █████╗ ███╗   ██╗███████╗██╗  ██╗    ██████╗  █████╗ ██╗  ██╗██╗    ██╗ █████╗ 
-██║   ██║██╔══██╗████╗  ██║██╔════╝██║  ██║    ██╔══██╗██╔══██╗██║  ██║██║    ██║██╔══██╗
-██║   ██║███████║██╔██╗ ██║███████╗███████║    ██████╔╝███████║███████║██║ █╗ ██║███████║
-╚██╗ ██╔╝██╔══██║██║╚██╗██║╚════██║██╔══██║    ██╔═══╝ ██╔══██║██╔══██║██║███╗██║██╔══██║
- ╚████╔╝ ██║  ██║██║ ╚████║███████║██║  ██║    ██║     ██║  ██║██║  ██║╚███╔███╔╝██║  ██║
-  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝
-```
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=700&lines=Data+Scientist+%7C+Builder+%7C+Problem+Solver;Python+%E2%9C%A6+SQL+%E2%9C%A6+FastAPI+%E2%9C%A6+AI;Turning+data+into+decisions+since+2023;CS+Undergrad+%40+India+%F0%9F%87%AE%F0%9F%87%B3)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vansh-pahwa-271028313)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vanshpahwa007)
-![Profile Views](https://komarev.com/ghpvc/?username=Vanshpahwa007&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-<img align="right" alt="coding gif" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3ZidnFmdjRtbjBoNWx6OHRpMHdvemtkYTJnODBvOHI2aTdtNmFjeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fIpnpuC4q4Tuy3tdG2/giphy.gif" />
-
-## 🧬 `whoami`
-
-```python
-class VanshPahwa:
-    
-    name       = "Vansh Pahwa"
-    location   = "India 🇮🇳"
-    education  = "B.Tech CSE — 2nd Year"
-    
-    focus = [
-        "Data Engineering",
-        "Data Science",
-        "Data Analysis", 
-        "Async Backend Dev",
-        "AI-Powered Tools"
-    ]
-    
-    currently_building = [
-        "data analysis pipelines"
-        "AI agents & voice pipelines",
-        "Browser automation tools",
-        "n8n workflow automations",
-        "IoT + sensor data systems"
-    ]
-    
-    
-    """
-    
-    open_to = ["Internships 💼", "Collabs 🤝", "Data roles 📊"]
-```
-
-<br clear="right"/>
-
----
-
-## ⚡ Tech Arsenal
-
-<div align="center">
-
-### 🔤 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-
-### 🔧 Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)
-![psycopg3](https://img.shields.io/badge/psycopg3-2C6A82?style=for-the-badge&logoColor=white)
-
-### 🗄️ Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🤖 AI & Automation
-![Gemini](https://img.shields.io/badge/Gemini_2.0_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-00B4D8?style=for-the-badge&logo=arduino&logoColor=white)
-![Pipecat](https://img.shields.io/badge/Pipecat-1A1A2E?style=for-the-badge&logoColor=white)
-
-### 📊 Data Analysis
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
-
-### 🛠️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🔍 querypeek | 🌿 GreenRoute Analytics |
-|:---:|:---:|
-| [![querypeek](https://github-readme-stats.vercel.app/api/pin/?username=Vanshpahwa007&repo=querypeek&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/Vanshpahwa007/querypeek) | [![GreenRoute](https://github-readme-stats.vercel.app/api/pin/?username=Vanshpahwa007&repo=Greenroute-analytics&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/Vanshpahwa007/Greenroute-analytics) |
-| AI-powered PostgreSQL dashboard. Live DB metrics, schema explorer, ER diagram gen, Gemini AI copilot, CSV/JSON export | Operational efficiency & sustainability analysis for Indian MSME logistics. Built for Hack4Impact as Team Lead |
-| `FastAPI` `psycopg3` `Gemini 2.0` `PostgreSQL` | `Python` `Data Analysis` `AI Route Optimization` |
-
-</div>
-
----
-
-## 📈 GitHub Stats
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vanshpahwa007/Vanshpahwa007/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vanshpahwa007/Vanshpahwa007/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Vanshpahwa007/Vanshpahwa007/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=vanshpahwa007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=vanshpahwa007&mode=dark&v=2026-11-11" width="100%" alt="Vansh Pahwa's code pet" />
 </picture>
 
-## 🏆 GitHub Trophies
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=vanshpahwa007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=vanshpahwa007&mode=dark&v=2026-11-11" width="100%" alt="About Vansh Pahwa: data driven human" />
+</picture>
+
+<a href="https://github.com/Vanshpahwa007/Greenroute-analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=0&r=Greenroute-analytics&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=0&r=Greenroute-analytics&mode=dark&v=2026-11-11" width="49%" alt="Greenroute-analytics:  Operational Efficiency &amp; Sustainability Analysis for Logistics" /></picture></a> <a href="https://github.com/Vanshpahwa007/querypeek"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=1&r=querypeek&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=1&r=querypeek&mode=dark&v=2026-11-11" width="49%" alt="querypeek: AI-powered PostgreSQL dashboard for data engineers and analysts." /></picture></a>
+<a href="https://github.com/Vanshpahwa007/coffee-barista--an-RAG-AI-agent"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=2&r=coffee-barista--an-RAG-AI-agent&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=2&r=coffee-barista--an-RAG-AI-agent&mode=dark&v=2026-11-11" width="49%" alt="coffee-barista--an-RAG-AI-agent:  AI Barista agent for a coffee shop. Using Google's open-source Agent Development Kit (ADK) and the Gemini 3.5 Flash model, you'll implement Retrieval-Augmented Generation (RAG) to ground the agent's recommendations in a mock menu dataset. " /></picture></a> <a href="https://github.com/Vanshpahwa007/data-agent"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=3&r=data-agent&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=vanshpahwa007&i=3&r=data-agent&mode=dark&v=2026-11-11" width="49%" alt="data-agent: Build and Deploy AI Agents with Gemini and BigQuery MCP server in Cloud Run" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=vanshpahwa007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=vanshpahwa007&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Jupyter Notebook, HTML, Procfile, Shell" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=vanshpahwa007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=vanshpahwa007&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+
+## Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Vansh%20Pahwa" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
 
 <div align="center">
-
-[![trophy](https://github-profile-trophy-unserori.vercel.app/?username=Vanshpahwa007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/ryo-ma/github-profile-trophy)
-
+  <!---->
 </div>
 
----
+<p align="center"><sub>Vansh Pahwa</sub></p>
 
-## 🗺️ Currently Exploring
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                   VANSH'S RADAR — 2026                      │
-├──────────────────────┬──────────────────────────────────────┤
-│  🎙️  Voice AI Agents │  Pipecat · Bolna · LiveKit Agents    │
-│  🌐  Browser Auto    │  browser-use · browserbase           │
-│  ⚙️   Workflow Auto   │  n8n pipelines                       │
-│  📡  IoT             │  Embedded systems · sensor streams   │
-│  🗄️  Data Eng        │  ETL · pipelines · warehousing       │
-│  📖  Reading         │  Principles of Building AI Agents    │
-└──────────────────────┴──────────────────────────────────────┘
-```
-
----
-
-<div align="center">
-
-### 💬 Random Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-*"data driven human — building at the intersection of AI, data & automation"*
-
-⭐ **Star my repos if you find them useful!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:0d1117&height=120&section=footer&text=Let%27s%20Build%20Something%20&fontSize=24&fontColor=58a6ff&animation=twinkling&fontAlignY=65" />
-
-</div>
+<p align="center"><sub>Vansh Pahwa · 
